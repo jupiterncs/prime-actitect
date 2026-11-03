@@ -1,0 +1,36 @@
+# --- Dados e Binários Pesados (Raw & Processed) ---
+data/dataset_psgnewcastle.zip
+data/raw/*.bin
+data/processed/*.parquet
+data/processed/*.tar.gz
+
+# --- Python & Virtualenv ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Empacotamento / Builds do ActiTect ---
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# --- Jupyter Notebooks & Checkpoints ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- Ambientes de Desenvolvimento & IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Logs e Arquivos Temporários de Sistema ---
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,48 @@
+# OS / Python
+**/__pycache__/
+**/*.py[cod]
+**/.DS_Store
+.venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+
+# build artifacts (top-level + per-package)
+build/
+dist/
+*.egg-info
+libs/*/build/
+libs/*/dist/
+libs/*/*.egg-info
+
+# copied docs (not tracked; copied at build time)
+libs/actitect/README.md
+libs/actitect/CITATION.cff
+libs/actitect/LICENSE
+libs/actitect-rbdisco/README.md
+libs/actitect-rbdisco/LICENSE
+libs/actitect-rbdisco/CITATION.cff
+libs/actitect/src/actitect/config/experiment_root.local.json
+
+# Data
+*.csv
+*.xlsx
+*.cwa
+*.gt3x
+*.pdf
+*.log
+*.png
+*.tar
+*.npy
+*.gz
+*.h5
+*.parquet
+*.back
+examples/public_dataset/out
+
+!docs/**/*.png
